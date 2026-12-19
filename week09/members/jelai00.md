@@ -12,7 +12,7 @@
 | 표 | 실습할 때 궁금했던 점 옆에 확인 방법을 적었다. |
 | 인라인 코드 | `git diff --staged`처럼 바로 입력할 수 있는 명령어를 구분했다. |
 | 체크리스트 | 해 본 일과 다음 목표를 체크 표시로 나눴다. |
-| 링크 | [Git 연습장](https://github.com/jelai00/git-practice)에서 실제 커밋을 볼 수 있도록 연결했다. |
+| 링크 | [8주차 실습 기록](https://github.com/jelai00/git-mentoring/blob/week08-jeh/week08/members/jelai00.md)에서 충돌을 해결한 과정을 볼 수 있도록 연결했다. |
 
 ## 실습하며 알게 된 점
 
